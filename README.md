@@ -1,1 +1,1 @@
-# WST-Activities
+# wst-activity-canuto
